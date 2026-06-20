@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Inducement Signals</string>
+    <string name="channel_signals">Trade Signals</string>
+    <string name="channel_signals_desc">Buy/Sell confluence alerts</string>
+</resources>
